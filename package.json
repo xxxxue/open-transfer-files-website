@@ -1,0 +1,7 @@
+{
+    "scripts": {
+        "a-a": "用 npm run 执行",
+        "dev": "go tool mygo dev",
+        "build": "go tool mygo build"
+    }
+}
